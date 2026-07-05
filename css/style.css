@@ -1,0 +1,1028 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul li {
+  list-style: none;
+  display: inline-block;
+}
+
+.benner {
+  background-image: url(../image/benner.png);
+  background-size: cover;
+  background-position: center center;
+  width: 100%;
+  min-height: 60vh;
+  height: auto;
+  position: relative;
+}
+
+.container {
+  max-width: 1440px !important;
+}
+
+.manu {
+  text-align: right;
+}
+
+.logo-img {
+  padding: 25px 0;
+}
+
+.manu ul {
+  margin: 0;
+  padding: 0;
+}
+
+.manu ul li a {
+  text-decoration: none;
+  color: #fff;
+  text-transform: uppercase;
+  padding: 28px 20px;
+  display: inline-block;
+  text-align: right;
+  transition: all 0.5s ease-in-out;
+}
+
+.manu ul li a:hover {
+  color: #ffbc06;
+}
+
+.benner-text h4 {
+  font:
+    500 35px "Roboto",
+    sans-serif;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.mobile-menu-toggle {
+  display: none;
+}
+
+.benner-text {
+  padding: 243px 0;
+}
+
+.benner-text h1 {
+  font:
+    700 58px "poppins",
+    sans-serif;
+  color: #34619f;
+  margin-bottom: 15px;
+}
+
+.benner-text p {
+  font:
+    400 22px "Roboto",
+    sans-serif;
+  color: #fff;
+  margin-bottom: 30px;
+}
+
+.benner-text a {
+  font:
+    500 16px "Poppins",
+    sans-serif;
+  text-decoration: none;
+  text-transform: uppercase;
+  color: #fff;
+  padding: 12px 30px;
+  background-color: #34619f;
+  display: inline-block;
+  margin-right: 10px;
+  transition: all 0.5s ease-in-out;
+}
+
+.benner-text a:hover {
+  color: #000;
+  background-color: #fff;
+}
+
+.benner-dots {
+  position: absolute;
+  bottom: 20px;
+  padding: 10px 0 0 670px;
+}
+
+.dots {
+  width: 37px;
+  height: 8px;
+  background-color: #34619f;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.dots1 {
+  width: 8px;
+  height: 8px;
+  background-color: #fff;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/*end*/
+/*about*/
+.m-top {
+  margin-top: 80px;
+}
+
+.about-text h6 {
+  font:
+    500 18px/30px "Roboto",
+    sans-serif;
+  color: #000;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  letter-spacing: 1px;
+  margin-left: 40px;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.about-text h6:before {
+  content: "";
+  position: absolute;
+  left: -40px;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  margin: auto 0;
+  width: 30px;
+  height: 2px;
+  background-color: #34619f;
+}
+
+.about-text h1 {
+  font:
+    800 35px/30px "Poppins",
+    sans-serif;
+  color: #34619f;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  font:
+    400 18px/30px "Roboto",
+    sans-serif;
+  color: #616161;
+  /* letter-spacing: 1px; */
+  /* text-align: justify; */
+}
+
+/*END*/
+/**/
+.about-text1 h6 {
+  font:
+    500 18px/30px "Roboto",
+    sans-serif;
+  color: #000;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  letter-spacing: 1px;
+  display: inline-block;
+  margin-left: 40px;
+  position: relative;
+}
+
+.about-text1 h6:before {
+  content: "";
+  position: absolute;
+  left: -39px;
+  top: 13px;
+  width: 30px;
+  height: 2px;
+  background-color: #34619f;
+}
+
+.about-text1 h1 {
+  font:
+    800 35px/30px "Poppins",
+    sans-serif;
+  color: #34619f;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.protect {
+  background-image: url(../image/protect.png);
+  background-repeat: no-repeat;
+  width: 100%;
+  background-size: cover;
+  background-position: center top;
+  padding: 70px 0;
+  margin-top: 50px;
+}
+
+.protect1 {
+  margin-top: 60px;
+}
+
+.protect-1 {
+  width: 60%;
+  margin-bottom: 20px;
+}
+
+.protect-1:hover {
+  animation: rotation 2s infinite linear;
+  transition: all 0.5s ease-in-out;
+}
+
+@keyframes rotation {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(359deg);
+  }
+}
+
+.protect1 p {
+  font:
+    600 24px/35px "Poppins",
+    sans-serif;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+/*end*/
+/*chart*/
+.chart-img {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+  min-height: 40vh;
+  height: auto;
+}
+
+.chart-img img {
+  /* width: 100%; */
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: -240px;
+  margin: 0 auto;
+  transform: scale(1);
+  transition: all 0.5s ease-in-out;
+}
+
+.chart-img img:hover {
+  transform: scale(1.1);
+}
+
+.chart-progres h1 {
+  font:
+    400 20px/50px "Poppins",
+    sans-serif;
+  color: #000;
+  display: none;
+  text-transform: uppercase;
+}
+
+.chart-progres1 {
+  width: 567px;
+  height: 16px;
+  background-color: #396cb0;
+}
+
+#chart {
+  width: 90%;
+  /* margin: 0px auto; */
+  padding: 1em 0;
+  position: relative;
+}
+
+#chart .item-wrap::after {
+  content: "";
+  display: table;
+  clear: left;
+}
+
+/*#chart .item-wrap .label {
+  float: left;
+  width: 25%;
+  text-align: right;
+  margin-right: 4%;
+  height: 50px;
+  line-height: 50px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 0.4em 0;
+}*/
+.label {
+  /* margin-bottom: 10px; */
+  font:
+    400 20px/50px "Poppins",
+    sans-serif;
+  color: #000;
+  /* margin-top: 10px; */
+}
+
+#chart .item-wrap .bar {
+  /* float: left; */
+  width: 70%;
+  margin-bottom: 10px;
+  position: relative;
+  height: 16px;
+  /* border-left: solid 1px #333; */
+  /* padding: 0.4em 0; */
+}
+
+#chart .item-wrap .bar .bar-fill {
+  height: 100%;
+  width: 0;
+  position: relative;
+  text-indent: -99999px;
+  /* border-top-right-radius: 10px; */
+  /* border-bottom-right-radius: 10px; */
+  border: solid 1px #396cb0;
+  background-color: #e12794;
+  background: #396cb0;
+  -webkit-transition: width 600ms cubic-bezier(0.585, 0.365, 0.61, 1.27);
+  -moz-transition: width 600ms cubic-bezier(0.585, 0.365, 0.61, 1.27);
+  -o-transition: width 600ms cubic-bezier(0.585, 0.365, 0.61, 1.27);
+  transition: width 600ms cubic-bezier(0.585, 0.365, 0.61, 1.27);
+}
+
+@media (max-width: 770px) {
+  #chart {
+    width: 95%;
+  }
+
+  #chart .item-wrap .label {
+    width: 30%;
+    margin-right: 4%;
+  }
+
+  #chart .item-wrap .bar {
+    width: 65%;
+  }
+}
+
+@media (max-width: 520px) {
+  #chart .item-wrap .label {
+    width: 0;
+  }
+
+  #chart .item-wrap .bar {
+    width: 95%;
+  }
+}
+
+.seemore {
+  margin-top: 10px;
+}
+
+/*end*/
+.docture {
+  background-image: url(../image/docture-bg.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center top;
+  width: 100%;
+  padding: 60px 0;
+  height: auto;
+  margin-top: 50px;
+}
+
+.docture-img {
+  width: 100%;
+  margin-top: 80px;
+  /* height: 600px; */
+  background-color: red;
+  position: relative;
+}
+
+.docture-img {
+  width: 100%;
+  /*height: 600px;*/
+  background-color: red;
+  position: relative;
+}
+
+.docture-img:before {
+  content: "";
+  position: absolute;
+  right: 0;
+  width: 0px;
+  margin: 0 auto;
+  left: 0;
+  height: 611px;
+  background-color: #000;
+  opacity: 0.5;
+  transition: all 0.5s ease-in-out;
+}
+
+.docture-img a img {
+  width: 100%;
+}
+
+.docture-img:hover:before {
+  width: 100%;
+  right: 0;
+  margin: 0 auto;
+  left: 0;
+}
+
+.social-icon {
+  position: absolute;
+  top: 0;
+}
+
+.social-icon ul {
+  padding: 0;
+  margin: 0;
+}
+
+.social-icon ul li a {
+  width: 50px;
+  height: 50px;
+  background-color: #fff;
+  border-radius: 50%;
+  line-height: 50px;
+  margin: 0 auto;
+  color: #1c3b64;
+  display: inline-block;
+  transition: all 0.5s ease-in-out;
+  margin: 4px;
+}
+
+.social-icon ul li a:hover {
+  background-color: #1c3b64;
+  color: #fff;
+}
+
+.social-icon ul li a i {
+  font-size: 20px;
+}
+
+.social-icon {
+  position: absolute;
+  top: 380px;
+  left: 116px;
+  transition: all 0.5s ease-in-out;
+  opacity: 0;
+}
+
+.docture-img:hover .social-icon {
+  top: 271px;
+  opacity: 1;
+}
+
+.docture-text h1 {
+  font:
+    600 25px/34px "Poppins",
+    sans-serif;
+  color: #fff;
+  letter-spacing: 1px;
+  margin-top: 15px;
+  transition: all 0.5s ease-in-out;
+}
+
+.docture-text h1:hover {
+  color: #1c3b64;
+}
+
+.docture-text p {
+  font:
+    400 20px/34px "Poppins",
+    sans-serif;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+/*end*/
+.protected {
+  width: 100%;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 25px;
+  transition: all 0.5s ease-in-out;
+  margin-top: 30px;
+}
+
+.protected img {
+  transform: scale(1);
+  transition: all 0.5s ease-in-out;
+}
+
+.protected h1 {
+  font:
+    500 30px/34px "Poppins",
+    sans-serif;
+  color: #000;
+  margin-top: 20px;
+  text-transform: uppercase;
+  transition: all 0.5s ease-in-out;
+}
+
+.protected p {
+  font:
+    400 16px/32px "Poppins",
+    sans-serif;
+  color: #000;
+  transition: all 0.5s ease-in-out;
+}
+
+.protected:hover {
+  background-color: #1c3b64;
+  /*margin-top: 40px;*/
+}
+
+.protected:hover img {
+  transform: scale(0.95);
+}
+
+.protected:hover h1 {
+  color: #fff;
+}
+
+.protected:hover p {
+  color: #fff;
+}
+
+/*end*/
+/*blog*/
+.blog {
+  width: 100%;
+  background-color: #fff;
+  box-shadow: 0 0 10px #ddd;
+  margin-top: 50px;
+  padding-bottom: 20px;
+}
+
+.blog:hover .blog-img img {
+  transform: scale(1.1);
+}
+
+.blog-img {
+  width: 100%;
+  height: 290px;
+  overflow: hidden;
+}
+
+.blog-img img {
+  width: 100%;
+  transform: scale(1);
+  transition: all 0.5s ease-in-out;
+}
+
+.blog-text {
+  padding: 21px 26px;
+}
+
+.blog-text h1:hover {
+  color: #1c3b64;
+}
+
+.blog-text h1 {
+  font:
+    800 22px/33px "Roboto",
+    sans-serif;
+  color: #000;
+}
+
+.blog-text span {
+  font:
+    400 16px/25px "Roboto",
+    sans-serif;
+  color: #000;
+  margin-right: 10px;
+}
+
+.blog-text span i {
+  margin-right: 10px;
+}
+
+.blog-text p {
+  font:
+    500 16px/25px "poppins",
+    sans-serif;
+  color: #000;
+  /*margin-right: 10px;*/
+  margin-top: 10px;
+  letter-spacing: 1px;
+}
+
+.blog-text a {
+  font:
+    600 16px/25px "poppins",
+    sans-serif;
+  text-transform: uppercase;
+  text-decoration: none;
+  width: 172px;
+  height: 50px;
+  color: #fff;
+  background-color: #1c3b64;
+  line-height: 50px;
+  text-align: center;
+  display: inline-block;
+  transition: all 0.5s ease-in-out;
+}
+
+.blog-text a:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+/*end*/
+/*footer*/
+.footer-bg {
+  width: 100%;
+  /* height: 439px; */
+  background-color: #1c3b64;
+}
+
+.footer1 {
+  padding: 50px 56px 0 30px;
+}
+
+.footer1 p {
+  font:
+    400 13px/30px "poppins",
+    sans-serif;
+  letter-spacing: 1px;
+  color: #fff;
+  margin-top: 35px;
+  margin-bottom: 20px;
+}
+
+.footer1 ul {
+  padding: 0;
+  margin: 0;
+}
+
+.footer1 ul li a i {
+  font-size: 25px;
+  color: #fff;
+  margin-right: 10px;
+}
+
+.footer2 h2 {
+  font:
+    800 25px/30px "Roboto",
+    sans-serif;
+  letter-spacing: 1px;
+  color: #fff;
+  margin-bottom: 30px;
+}
+
+.footer2 {
+  padding: 50px 0 0 0px;
+}
+
+.footer2 ul {
+  padding: 0;
+  margin: 0;
+}
+
+.footer2 ul li {
+  display: block;
+}
+
+.footer2 ul li a {
+  text-decoration: none;
+  font:
+    400 13px/35px "poppins",
+    sans-serif;
+  color: #fff;
+  margin-left: 20px;
+  position: relative;
+}
+
+.footer2 ul li a:before {
+  content: "\f0da";
+  font-family: "Font Awesome 6 free";
+  font-size: 16px;
+  font-weight: 900;
+  position: absolute;
+  left: -20px;
+}
+
+.footer3 h2 {
+  font:
+    800 25px/30px "Roboto",
+    sans-serif;
+  letter-spacing: 1px;
+  color: #fff;
+  margin-bottom: 30px;
+}
+
+.footer3 {
+  padding: 50px 0 110px 0px;
+}
+
+.footer3 ul {
+  padding: 0;
+  margin: 0;
+}
+
+.footer3 ul li {
+  display: block;
+}
+
+.footer3 ul li a {
+  /* text-align: center; */
+  text-decoration: none;
+  font:
+    400 13px/44px "poppins",
+    sans-serif;
+  color: #fff;
+  /* margin-left: 20px; */
+  /* position: relative; */
+  vertical-align: middle !;
+}
+
+.footer3 ul li a i {
+  margin-right: 10px;
+  font-size: 25px;
+  position: relative;
+  top: 6px;
+}
+
+.copywright {
+  display: block;
+}
+
+.copywright h1 {
+  font:
+    400 13px/44px "poppins",
+    sans-serif;
+  color: #fff;
+  margin: 0;
+  padding: 7px !important;
+  display: block;
+  padding: 0;
+  text-align: center;
+  border-top: 2px solid #fff;
+}
+
+/* Add this to the bottom of your existing CSS file */
+
+/* Global responsive adjustments */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Media query for tablets */
+@media (max-width: 991px) {
+  /* Navbar adjustments */
+  .manu {
+    text-align: center;
+  }
+
+  .manu ul li a {
+    padding: 15px 10px;
+  }
+
+  /* Banner adjustments */
+  .benner {
+    height: auto;
+    padding-bottom: 50px;
+  }
+
+  .benner-text {
+    padding: 100px 0 50px;
+    text-align: center;
+  }
+
+  .benner-text h1 {
+    font-size: 42px;
+  }
+
+  .benner-text p {
+    font-size: 18px;
+  }
+
+  .benner-dots {
+    padding: 10px 0;
+    position: static;
+    text-align: center;
+  }
+
+  /* About section */
+  .about-img {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  /* Protection grid */
+  .protect {
+    height: auto;
+    padding-bottom: 40px;
+  }
+
+  /* Chart section */
+  .chart-img {
+    height: auto;
+    margin-bottom: 30px;
+  }
+
+  .chart-img img {
+    position: static;
+    max-width: 100%;
+    margin: 0 auto;
+    display: block;
+  }
+
+  /* Doctor profiles */
+  .docture {
+    height: auto;
+    padding-bottom: 40px;
+  }
+
+  .social-icon {
+    left: 0;
+    right: 0;
+  }
+
+  /* Symptoms and blog sections */
+  .protected {
+    height: auto;
+    min-height: 450px;
+  }
+
+  .blog {
+    height: auto;
+    margin-bottom: 30px;
+  }
+}
+
+/* Media query for mobile devices */
+@media (max-width: 767px) {
+  /* Mobile navbar */
+  .logo-img {
+    text-align: center;
+  }
+
+  .manu {
+    position: relative;
+  }
+
+  .manu ul {
+    display: none;
+    width: 100%;
+    background-color: rgba(52, 97, 159, 0.9);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 100;
+  }
+
+  .manu ul.show {
+    display: block;
+  }
+
+  .manu ul li {
+    display: block;
+    text-align: center;
+  }
+
+  .manu ul li a {
+    padding: 12px 0;
+    display: block;
+  }
+
+  /* Mobile menu toggle button */
+  .mobile-menu-toggle {
+    display: block;
+    background-color: #34619f;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 18px;
+    cursor: pointer;
+    margin: 0 auto 15px;
+  }
+
+  /* Banner section */
+  .benner-text h4 {
+    font-size: 28px;
+  }
+
+  .benner-text h1 {
+    font-size: 32px;
+  }
+
+  .benner-text p {
+    font-size: 16px;
+  }
+
+  .benner-text a {
+    display: block;
+    width: 80%;
+    margin: 10px auto;
+    text-align: center;
+  }
+
+  /* Section headings */
+  .about-text h1,
+  .about-text1 h1 {
+    font-size: 28px;
+    line-height: 1.3;
+  }
+
+  /* Protection grid */
+  .protect-1 {
+    width: 40%;
+  }
+
+  .protect1 p {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  /* Doctor profiles */
+  .docture-img {
+    max-width: 280px;
+    margin: 30px auto;
+  }
+
+  .docture-img:hover .social-icon {
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  /* Symptoms and blog */
+  .protected {
+    padding: 20px;
+    margin-top: 30px;
+  }
+
+  .protected h1 {
+    font-size: 24px;
+  }
+
+  .protected p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .blog-text h1 {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  .blog-text a {
+    width: 100%;
+  }
+
+  /* Footer */
+  .footer1,
+  .footer2,
+  .footer3 {
+    padding: 30px 15px;
+    text-align: center;
+  }
+
+  .footer2 ul li a:before {
+    position: static;
+    margin-right: 5px;
+  }
+
+  .footer3 ul li a i {
+    display: block;
+    margin: 0 auto 5px;
+  }
+}
+
+/* Media query for extra small devices */
+@media (max-width: 575px) {
+  .benner-text h1 {
+    font-size: 26px;
+  }
+
+  .about-text h6,
+  .about-text1 h6 {
+    font-size: 16px;
+  }
+
+  .about-text h1,
+  .about-text1 h1 {
+    font-size: 24px;
+  }
+
+  .about-text p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  #chart .item-wrap .label {
+    font-size: 16px;
+  }
+
+  .protected {
+    min-height: auto;
+  }
+}
